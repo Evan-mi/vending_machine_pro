@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>878</width>
+    <height>648</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="font">
+   <font>
+    <family>微软雅黑</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>自助售货机</string>
+  </property>
+  <property name="layoutDirection">
+   <enum>Qt::LeftToRight</enum>
+  </property>
+  <property name="autoFillBackground">
+   <bool>true</bool>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="layoutDirection">
+    <enum>Qt::LeftToRight</enum>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#centralwidget {
+    background-color: rgb(185, 255, 235); 
+}</string>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QFrame" name="frame">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="autoFillBackground">
+       <bool>false</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QFrame{
+background-color:rgb(185, 255, 235)
+}</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QPushButton" name="pushBuy">
+       <property name="geometry">
+        <rect>
+         <x>220</x>
+         <y>180</y>
+         <width>300</width>
+         <height>80</height>
+        </rect>
+       </property>
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>300</width>
+         <height>80</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* 购买商品按钮 - 绿色主题 */
+QPushButton {
+    background-color: #4CAF50; /* 绿色背景 */
+    color: white;             /* 白色文字 */
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 15px 30px;
+    border: 2px solid #388E3C; /* 深绿色边框 */
+}
+
+QPushButton:hover {
+    background-color: #66BB6A; /* 亮绿色 */
+    border: 3px solid #43A047; /* 加粗边框 */
+    box-shadow: 0 0 15px rgba(76, 175, 80, 0.7); /* 发光效果 */
+    transform: scale(1.08); /* 轻微放大 */
+}
+
+QPushButton:pressed {
+    background-color: #388E3C; /* 深绿色 */
+    border: 3px solid #2E7D32; /* 更深的绿色边框 */
+    transform: scale(0.98); /* 按下效果 */
+}
+
+/* 动画效果 */
+QPushButton {
+    transition: all 0.3s ease;
+}</string>
+       </property>
+       <property name="text">
+        <string>购买商品</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushSet">
+       <property name="geometry">
+        <rect>
+         <x>220</x>
+         <y>290</y>
+         <width>300</width>
+         <height>80</height>
+        </rect>
+       </property>
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>300</width>
+         <height>80</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* 购买商品按钮 - 绿色主题 */
+QPushButton {
+    background-color: #4CAF50; /* 绿色背景 */
+    color: white;             /* 白色文字 */
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 15px 30px;
+    border: 2px solid #388E3C; /* 深绿色边框 */
+}
+
+QPushButton:hover {
+    background-color: #66BB6A; /* 亮绿色 */
+    border: 3px solid #43A047; /* 加粗边框 */
+    box-shadow: 0 0 15px rgba(76, 175, 80, 0.7); /* 发光效果 */
+    transform: scale(1.08); /* 轻微放大 */
+}
+
+QPushButton:pressed {
+    background-color: #388E3C; /* 深绿色 */
+    border: 3px solid #2E7D32; /* 更深的绿色边框 */
+    transform: scale(0.98); /* 按下效果 */
+}
+
+/* 动画效果 */
+QPushButton {
+    transition: all 0.3s ease;
+}</string>
+       </property>
+       <property name="text">
+        <string>管理员模式</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushClose">
+       <property name="geometry">
+        <rect>
+         <x>660</x>
+         <y>10</y>
+         <width>101</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>75</width>
+         <height>20</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* 正常状态 - 红色边框 */
+QPushButton {
+    background-color: #ffffff;  
+    color: #d32f2f;           
+    font-size: 16px;
+    font-weight: bold;       
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: 2px solid #d32f2f; 
+}
+
+/* 悬停状态 - 非常明显的效果 */
+QPushButton:hover {
+    background-color: #ffebee; 
+    color: #b71c1c;       
+    border: 3px solid #b71c1c;
+    box-shadow: 0 0 8px rgba(211, 47, 47, 0.6);
+    transform: scale(1.05);
+}
+
+QPushButton:pressed {
+    background-color: #ffcdd2; 
+    color: #8e0000;           
+    border: 3px solid #8e0000;
+    transform: scale(0.98);
+}</string>
+       </property>
+       <property name="text">
+        <string>退出</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label">
+       <property name="geometry">
+        <rect>
+         <x>180</x>
+         <y>40</y>
+         <width>391</width>
+         <height>91</height>
+        </rect>
+       </property>
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="font">
+        <font>
+         <family>黑体</family>
+         <pointsize>28</pointsize>
+        </font>
+       </property>
+       <property name="layoutDirection">
+        <enum>Qt::LeftToRight</enum>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: #2c3e50;
+background-color: rgba(255, 255, 255, 0.7);
+border-radius: 10px;
+padding: 10px;</string>
+       </property>
+       <property name="text">
+        <string>自助售货机</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_2">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>530</y>
+         <width>701</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>copyright @ 2025【scu：pxj xyj zyy】... All rights reserved   V1.7.0</string>
+       </property>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
